@@ -1,0 +1,1 @@
+# Frontend\n\nThis folder will contain all frontend-related code and assets.\n
